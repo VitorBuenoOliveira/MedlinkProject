@@ -6,7 +6,7 @@ Todo município é responsável por levar os pacientes do SUS até o tratamento:
 
 > ⚠️ **O MedLink não é um sistema de urgência/emergência (SAMU).** Ele organiza o transporte agendado e recorrente de pacientes, além das altas e voltas que surgem ao longo do plantão.
 
-O projeto nasceu da experiência de um dos integrantes na central de ambulâncias de Hortolândia/SP, onde cerca de 300 pacientes por dia são organizados com e-mail, planilha impressa e papel recortado à mão.
+O projeto nasceu de um problema comum nesse serviço: boa parte da organização ainda depende de e-mail, planilha impressa e papel.
 
 ## O protótipo (Projeto Integrador 2025)
 
@@ -22,7 +22,7 @@ Este repositório contém o **protótipo funcional** apresentado no Projeto Inte
 
 ## Próximos passos (2026)
 
-O produto está sendo reconstruído a partir da operação real de uma central:
+O produto está sendo reconstruído em torno das etapas do transporte sanitário:
 
 1. **Triagem:** indicar o veículo certo para cada paciente (van, carro, van adaptada ou ambulância)
 2. **Planejamento:** montar as linhas fixas e encaixar os pacientes recorrentes, como os de hemodiálise
